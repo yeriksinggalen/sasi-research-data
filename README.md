@@ -19,3 +19,6 @@ Source audiovisual works belong to the original publishers and creators. Only li
 
 ## Visual design
 The three `illustration-*.svg` assets are AI-assisted original conceptual vector illustrations intended only to explain the subject visually. They are not source photographs, research evidence or representations of named communities or events. Original video thumbnails come from their YouTube publishers; original analytical diagrams are the authors’ revised draw.io synthesis.
+
+## Source-linked highlighted evidence
+`transcript-evidence.csv` and `transcript-evidence.json` contain brief selected Indonesian excerpts from the existing working source compilation, with video ID, source role, timestamp when recorded, and the applicable open codes already documented for the same video. Highlighting is a retrospective explanatory presentation, not a claimed contemporaneous coding screenshot or a newly calculated coding frequency. V8 preserves on-screen text, while V11 is a supporting summary and not verbatim dialogue. Full third-party transcripts are not redistributed.

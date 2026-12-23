@@ -1,0 +1,211 @@
+[
+  {
+    "evidence_id": "E01",
+    "video_id": "V1",
+    "source": "National Geographic Indonesia. Tradisi Sasi: Melindungi Sumber Daya Alam dengan Kepercayaan Leluhur",
+    "source_role": "Transcript/excerpt",
+    "start": "00:02:24",
+    "end": "00:03:40",
+    "excerpt_id": "Setidaknya selama 1.000 hari, mereka melarang mengambil sumber daya di rawa atau hutan tempat mendiang pernah berburu.",
+    "codes": [
+      "O01",
+      "O02",
+      "O16"
+    ],
+    "analytical_note": "A reported closure linked to mourning and access restriction.",
+    "url": "https://youtu.be/uEBMCAKEuVA?t=144"
+  },
+  {
+    "evidence_id": "E02",
+    "video_id": "V2",
+    "source": "ANTARA News. Mengenal Sasi, sebuah tradisi menjaga laut dari Indonesia timur",
+    "source_role": "Transcript/excerpt",
+    "start": "00:01:31",
+    "end": "00:02:04",
+    "excerpt_id": "Tradisi Buka Sasi dipimpin oleh kelompok perempuan Waifuna",
+    "codes": [
+      "O21"
+    ],
+    "analytical_note": "Women are described as leading the opening of Sasi.",
+    "url": "https://youtu.be/QnMgoi0kzfY?t=91"
+  },
+  {
+    "evidence_id": "E03",
+    "video_id": "V2",
+    "source": "ANTARA News. Mengenal Sasi, sebuah tradisi menjaga laut dari Indonesia timur",
+    "source_role": "Transcript/excerpt",
+    "start": "00:03:14",
+    "end": "00:03:45",
+    "excerpt_id": "pendampingan pelatihan monitoring, mengenal jenis-jenis teripang, serta pelatihan menyelam bebas",
+    "codes": [
+      "O22",
+      "O27"
+    ],
+    "analytical_note": "Training and institutional support are described in the account.",
+    "url": "https://youtu.be/QnMgoi0kzfY?t=194"
+  },
+  {
+    "evidence_id": "E04",
+    "video_id": "V3",
+    "source": "Narasi Newsroom. Sasi, Benteng Kearifan Lokal Maluku | Explained",
+    "source_role": "Transcript/excerpt",
+    "start": "00:03:35",
+    "end": "00:05:42",
+    "excerpt_id": "Dalam pelaksanaannya, Sasi dijaga langsung oleh lembaga adat Kewang.",
+    "codes": [
+      "O11",
+      "O12"
+    ],
+    "analytical_note": "The narrator identifies the customary institution responsible for oversight.",
+    "url": "https://youtu.be/r19_UNZ55iQ?t=215"
+  },
+  {
+    "evidence_id": "E05",
+    "video_id": "V4",
+    "source": "Kompas.com. Mengenal Sasi, Aturan Supranatural Masyarakat Raja Ampat",
+    "source_role": "Transcript/excerpt",
+    "start": "00:01:03",
+    "end": "00:01:52",
+    "excerpt_id": "Proses pembukaan diawali kebaktian di gereja, dilanjutkan pencabutan plang Sasi.",
+    "codes": [
+      "O05",
+      "O17"
+    ],
+    "analytical_note": "Religious observance and marker removal accompany conditional reopening.",
+    "url": "https://youtu.be/i51oEZGi8Ws?t=63"
+  },
+  {
+    "evidence_id": "E06",
+    "video_id": "V5",
+    "source": "Kompas.com. Tradisi Sasi, Cara Warga Kampung Yensner untuk Hidup Lebih Lama",
+    "source_role": "Transcript/excerpt",
+    "start": "00:01:24",
+    "end": "00:02:08",
+    "excerpt_id": "Di daerah ini kami jaga bersama: masyarakat kampung, pemerintah kampung, dan kawasan konservasi laut.",
+    "codes": [
+      "O24",
+      "O27"
+    ],
+    "analytical_note": "The speaker describes joint stewardship across local and formal actors.",
+    "url": "https://youtu.be/BKFiJHlJtP8?t=84"
+  },
+  {
+    "evidence_id": "E07",
+    "video_id": "V6",
+    "source": "IPAS Edukasi. Tradisi Daerah Maluku & Papua \"Tradisi Sasi Menjaga Alam dan Budaya\" - IPAS",
+    "source_role": "Transcript/excerpt",
+    "start": "00:00:48",
+    "end": "00:02:10",
+    "excerpt_id": "Sasi merupakan tradisi leluhur untuk pelestarian alam di darat maupun di laut.",
+    "codes": [
+      "O18",
+      "O09"
+    ],
+    "analytical_note": "An educational account links inherited tradition to resource protection.",
+    "url": "https://youtu.be/PgW1ZF29l30?t=48"
+  },
+  {
+    "evidence_id": "E08",
+    "video_id": "V6",
+    "source": "IPAS Edukasi. Tradisi Daerah Maluku & Papua \"Tradisi Sasi Menjaga Alam dan Budaya\" - IPAS",
+    "source_role": "Transcript/excerpt",
+    "start": "00:00:48",
+    "end": "00:02:10",
+    "excerpt_id": "Tradisi ini mengajarkan kedisiplinan, tanggung jawab, dan rasa hormat terhadap alam.",
+    "codes": [
+      "O19"
+    ],
+    "analytical_note": "The relationship with nature is framed as respect rather than unrestricted extraction.",
+    "url": "https://youtu.be/PgW1ZF29l30?t=48"
+  },
+  {
+    "evidence_id": "E09",
+    "video_id": "V7",
+    "source": "Kompas.com. Tradisi Sasi di Kampung Mandoni",
+    "source_role": "Transcript/excerpt",
+    "start": "00:00:05",
+    "end": "00:01:26",
+    "excerpt_id": "Kalau tiga bulan kemudian dibuka, mereka pergi mencari tidak ragu lagi, tinggal pilih—hasil laut melimpah.",
+    "codes": [
+      "O02",
+      "O10"
+    ],
+    "analytical_note": "The speaker associates the closure interval with reported abundance, not measured recovery.",
+    "url": "https://youtu.be/bZG3eHsCGHU?t=5"
+  },
+  {
+    "evidence_id": "E10",
+    "video_id": "V8",
+    "source": "Good News From Indonesia. Tradisi Sasi, Cara Unik Menjaga Sumber Daya Alam — Video GNFI",
+    "source_role": "On-screen text",
+    "start": "",
+    "end": "",
+    "excerpt_id": "Tradisi Sasi merupakan hukum adat berupa larangan mengambil hasil sumber daya alam tertentu.",
+    "codes": [
+      "O01",
+      "O11"
+    ],
+    "analytical_note": "The on-screen infographic defines Sasi in terms of customary restriction.",
+    "url": "https://youtu.be/cyF2xgWT37A"
+  },
+  {
+    "evidence_id": "E11",
+    "video_id": "V8",
+    "source": "Good News From Indonesia. Tradisi Sasi, Cara Unik Menjaga Sumber Daya Alam — Video GNFI",
+    "source_role": "On-screen text",
+    "start": "",
+    "end": "",
+    "excerpt_id": "Tujuan utama: melestarikan dan menjaga mutu sumber daya alam.",
+    "codes": [
+      "O09",
+      "O10"
+    ],
+    "analytical_note": "On-screen text relates a stated conservation objective to resource quality.",
+    "url": "https://youtu.be/cyF2xgWT37A"
+  },
+  {
+    "evidence_id": "E12",
+    "video_id": "V9",
+    "source": "National Geographic Indonesia. Budaya Indonesia: Makna Tradisi Adat Sasi Bagi Raja Ampat",
+    "source_role": "Transcript/excerpt",
+    "start": "00:00:00",
+    "end": "00:01:44",
+    "excerpt_id": "menyanyi pujian khusus untuk Tuhan. Setelah selesai menyanyi, baru bisa turun ke pantai mengambil hasil laut.",
+    "codes": [
+      "O05",
+      "O17"
+    ],
+    "analytical_note": "The account associates permission to harvest with a religiously meaningful sequence.",
+    "url": "https://youtu.be/nMAVURKvQOg?t=0"
+  },
+  {
+    "evidence_id": "E13",
+    "video_id": "V10",
+    "source": "iNews Papua. I NEWS PAPUA - Tradisi Adat Sasi Perkebunan Pala",
+    "source_role": "Transcript/excerpt",
+    "start": "00:01:56",
+    "end": "00:02:25",
+    "excerpt_id": "Proses Sasi kebun pala dilakukan hingga enam bulan, saat kualitas buah pala sudah sangat tua, agar hasil panen berkualitas terbaik dan bernilai jual tinggi.",
+    "codes": [
+      "O02",
+      "O10",
+      "O25"
+    ],
+    "analytical_note": "The narrator connects the waiting period with crop maturity and expected sale value.",
+    "url": "https://youtu.be/ha2qwXwLT00?t=116"
+  },
+  {
+    "evidence_id": "E14",
+    "video_id": "V11",
+    "source": "RRI Ambon. Sasi Adat Maluku, Kearifan Lokal Untuk Menjaga Alam | OBROLAN BUDAYA",
+    "source_role": "Supporting summary",
+    "start": "",
+    "end": "",
+    "excerpt_id": "Lembaga adat pengawas pelaksanaan Sasi di laut maupun darat.",
+    "codes": [
+      "O12"
+    ],
+    "analytical_note": "Supporting summary identifies the role of Kewang; not a verbatim transcript.",
+    "url": "https://youtu.be/ws0wcT-qG7c"
+  }
+]
