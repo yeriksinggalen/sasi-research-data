@@ -16,3 +16,6 @@ Inductive meaning-unit coding, axial grouping and selective coding identify the 
 
 ## Access and rights
 Source audiovisual works belong to the original publishers and creators. Only links, researcher-generated coding and selected paraphrased evidence are made available. YouTube thumbnail and playback are served by YouTube, with direct links to the original video and its transcript controls. No full transcripts, translations, video files, screenshots, or publisher PDFs are distributed. The research records remain subject to the authors' access conditions and third-party rights. No identifying author metadata is included inside the dashboard or filenames. During double-blind review, the editor can supply anonymized files to reviewers; repository ownership itself can identify the author.
+
+## Visual design
+The three `illustration-*.svg` assets are AI-assisted original conceptual vector illustrations intended only to explain the subject visually. They are not source photographs, research evidence or representations of named communities or events. Original video thumbnails come from their YouTube publishers; original analytical diagrams are the authors’ revised draw.io synthesis.
