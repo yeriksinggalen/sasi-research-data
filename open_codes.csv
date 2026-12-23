@@ -1,0 +1,31 @@
+id,label,meaning_id,axial,videos
+O01,Resource extraction prohibition,Larangan mengambil sumber daya selama Sasi,A1,V1; V3; V4; V5; V6; V8; V10
+O02,Temporal closure,Pembatasan berlaku untuk jangka waktu tertentu,A1,V1; V4; V6; V7; V8; V9; V10
+O03,Spatial zoning,Wilayah tertentu ditetapkan sebagai area Sasi,A1,V1; V3; V4; V5
+O04,Boundary marking,Tanda fisik menandai area larangan,A1,V1; V3; V4; V5
+O05,Ritualized reopening,Akses dibuka kembali melalui proses tertentu,A1,V1; V4; V7; V9; V10
+O06,Selective harvest rules,Panen tetap diatur setelah Sasi dibuka,A1,V4
+O07,Harvest-method restriction,Alat atau metode pemanfaatan sumber daya dibatasi,A1,V5
+O08,Ecosystem recovery,Penutupan memberi kesempatan ekosistem pulih,A2,V1; V3
+O09,Biodiversity/resource protection,"Perlindungan biota, hutan, laut, atau sumber daya",A2,V1; V2; V3; V4; V6; V8
+O10,Resource quality and abundance,Sasi berkaitan dengan mutu atau kelimpahan hasil,A2,V7; V8; V10
+O11,Customary authority,Aturan memperoleh otoritas dari adat atau tetua,A3,V1; V3; V6; V8; V10; V11
+O12,Customary institutional oversight,Lembaga adat mengawasi pelaksanaan Sasi,A3,V3; V11
+O13,Monetary sanction,Pelanggaran dikenai denda,A3,V3; V7
+O14,Physical/supernatural sanction,Pelanggaran dikaitkan dengan hukuman fisik atau supranatural,A3,V3; V4; V10
+O15,Community self-enforcement,Norma dipertahankan melalui pengawasan sosial,A3,V3
+O16,Mourning-linked restriction,Penutupan sumber daya terkait kematian atau berkabung,A4,V1
+O17,Religious legitimation,"Tuhan, gereja, doa, dan keyakinan memberi legitimasi",A4,V2; V4; V6; V8; V9; V10
+O18,Ancestral connection,Sasi menghubungkan praktik sekarang dengan leluhur,A4,V1; V6; V9; V10; V11
+O19,Reciprocity with nature,Hubungan dengan alam dimaknai sebagai penghormatan atau timbal balik,A4,V6; V8
+O20,Intergenerational responsibility,Sasi diarahkan pada keberlanjutan generasi berikutnya,A5,V2; V3; V6
+O21,Women's leadership,Perempuan menjadi pelaku atau pengelola Sasi,A5,V2; V4
+O22,Knowledge and skill transfer,Praktik Sasi menjadi ruang transfer pengetahuan dan keterampilan,A5,V2
+O23,Social redistribution,Hasil Sasi digunakan untuk kepentingan sosial,A5,V2
+O24,Collective community action,Pelaksanaan melibatkan kerja bersama antarkomunitas atau aktor lokal,A5,V5; V7
+O25,Economic return,Pembukaan Sasi menghasilkan nilai ekonomi,A6,V5; V7; V10; V11
+O26,Tourism co-benefit,Pemulihan sumber daya berkaitan dengan pengembangan wisata,A6,V3
+O27,Multi-actor collaboration,"Adat berinteraksi dengan pemerintah, NGO, atau konservasi formal",A7,V1; V2; V4; V5; V10
+O28,Cultural revitalization,Praktik lama dihidupkan atau diaktifkan kembali,A7,V1; V4; V9; V10
+O29,Tradition loss/change,Modernisasi dikaitkan dengan melemahnya praktik lama,A7,V1; V11
+O30,Integration with modern conservation,Sasi disejajarkan atau dihubungkan dengan konservasi kontemporer,A7,V1; V2; V4; V5

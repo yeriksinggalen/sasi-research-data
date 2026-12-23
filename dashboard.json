@@ -1,0 +1,727 @@
+{
+  "corpus": [
+    {
+      "id": "V1",
+      "source": "National Geographic Indonesia. Tradisi Sasi: Melindungi Sumber Daya Alam dengan Kepercayaan Leluhur",
+      "context": "Wasur and Marori; documentary transcript.",
+      "url": "https://youtu.be/uEBMCAKEuVA",
+      "role": "Transcript/excerpt",
+      "youtube_id": "uEBMCAKEuVA",
+      "transcript_access": "Original YouTube captions/transcript where provided; working copy for editorial review on request."
+    },
+    {
+      "id": "V2",
+      "source": "ANTARA News. Mengenal Sasi, sebuah tradisi menjaga laut dari Indonesia timur",
+      "context": "Kapacol; report on Waifuna women’s Sasi.",
+      "url": "https://youtu.be/QnMgoi0kzfY",
+      "role": "Transcript/excerpt",
+      "youtube_id": "QnMgoi0kzfY",
+      "transcript_access": "Original YouTube captions/transcript where provided; working copy for editorial review on request."
+    },
+    {
+      "id": "V3",
+      "source": "Narasi Newsroom. Sasi, Benteng Kearifan Lokal Maluku | Explained",
+      "context": "Haruku, Morela, and Rutong; news explainer.",
+      "url": "https://youtu.be/r19_UNZ55iQ",
+      "role": "Transcript/excerpt",
+      "youtube_id": "r19_UNZ55iQ",
+      "transcript_access": "Original YouTube captions/transcript where provided; working copy for editorial review on request."
+    },
+    {
+      "id": "V4",
+      "source": "Kompas.com. Mengenal Sasi, Aturan Supranatural Masyarakat Raja Ampat",
+      "context": "Adui; news report.",
+      "url": "https://youtu.be/i51oEZGi8Ws",
+      "role": "Transcript/excerpt",
+      "youtube_id": "i51oEZGi8Ws",
+      "transcript_access": "Original YouTube captions/transcript where provided; working copy for editorial review on request."
+    },
+    {
+      "id": "V5",
+      "source": "Kompas.com. Tradisi Sasi, Cara Warga Kampung Yensner untuk Hidup Lebih Lama",
+      "context": "Yensner; news report.",
+      "url": "https://youtu.be/BKFiJHlJtP8",
+      "role": "Transcript/excerpt",
+      "youtube_id": "BKFiJHlJtP8",
+      "transcript_access": "Original YouTube captions/transcript where provided; working copy for editorial review on request."
+    },
+    {
+      "id": "V6",
+      "source": "IPAS Edukasi. Tradisi Daerah Maluku & Papua \"Tradisi Sasi Menjaga Alam dan Budaya\" - IPAS",
+      "context": "Educational narrative on Maluku and Papua.",
+      "url": "https://youtu.be/PgW1ZF29l30",
+      "role": "Transcript/excerpt",
+      "youtube_id": "PgW1ZF29l30",
+      "transcript_access": "Original YouTube captions/transcript where provided; working copy for editorial review on request."
+    },
+    {
+      "id": "V7",
+      "source": "Kompas.com. Tradisi Sasi di Kampung Mandoni",
+      "context": "Mandoni and associated villages; customary account.",
+      "url": "https://youtu.be/bZG3eHsCGHU",
+      "role": "Transcript/excerpt",
+      "youtube_id": "bZG3eHsCGHU",
+      "transcript_access": "Original YouTube captions/transcript where provided; working copy for editorial review on request."
+    },
+    {
+      "id": "V8",
+      "source": "Good News From Indonesia. Tradisi Sasi, Cara Unik Menjaga Sumber Daya Alam — Video GNFI",
+      "context": "Animated infographic; on-screen text.",
+      "url": "https://youtu.be/cyF2xgWT37A",
+      "role": "On-screen text",
+      "youtube_id": "cyF2xgWT37A",
+      "transcript_access": "Original on-screen text, view video"
+    },
+    {
+      "id": "V9",
+      "source": "National Geographic Indonesia. Budaya Indonesia: Makna Tradisi Adat Sasi Bagi Raja Ampat",
+      "context": "Raja Ampat; customary account.",
+      "url": "https://youtu.be/nMAVURKvQOg",
+      "role": "Transcript/excerpt",
+      "youtube_id": "nMAVURKvQOg",
+      "transcript_access": "Original YouTube captions/transcript where provided; working copy for editorial review on request."
+    },
+    {
+      "id": "V10",
+      "source": "iNews Papua. I NEWS PAPUA - Tradisi Adat Sasi Perkebunan Pala",
+      "context": "Irarutu nutmeg Sasi in Kaimana; news report.",
+      "url": "https://youtu.be/ha2qwXwLT00",
+      "role": "Transcript/excerpt",
+      "youtube_id": "ha2qwXwLT00",
+      "transcript_access": "Original YouTube captions/transcript where provided; working copy for editorial review on request."
+    },
+    {
+      "id": "V11",
+      "source": "RRI Ambon. Sasi Adat Maluku, Kearifan Lokal Untuk Menjaga Alam | OBROLAN BUDAYA",
+      "context": "Sixty-minute radio discussion; summary only.",
+      "url": "https://youtu.be/ws0wcT-qG7c",
+      "role": "Supporting summary",
+      "youtube_id": "ws0wcT-qG7c",
+      "transcript_access": "Supporting summary only"
+    }
+  ],
+  "axial": [
+    {
+      "id": "A1",
+      "label": "Regulated Access and Cyclical Closure",
+      "codes": [
+        "O01",
+        "O02",
+        "O03",
+        "O04",
+        "O05",
+        "O06",
+        "O07"
+      ],
+      "description": "Sasi regulates who may access resources, when access is allowed, where restrictions apply, how resources may be harvested, and which resources are subject to closure."
+    },
+    {
+      "id": "A2",
+      "label": "Ecological Stewardship and Resource Regeneration",
+      "codes": [
+        "O08",
+        "O09",
+        "O10"
+      ],
+      "description": "Closure is associated with ecosystem recovery, biodiversity and resource protection, and improvement in the quality or abundance of harvestable resources."
+    },
+    {
+      "id": "A3",
+      "label": "Customary Authority and Compliance",
+      "codes": [
+        "O11",
+        "O12",
+        "O13",
+        "O14",
+        "O15"
+      ],
+      "description": "Rules are maintained through customary authority, institutional oversight, sanctions, and community-based social control."
+    },
+    {
+      "id": "A4",
+      "label": "Spiritual and Cultural Legitimacy",
+      "codes": [
+        "O16",
+        "O17",
+        "O18",
+        "O19"
+      ],
+      "description": "Compliance is supported by mourning practices, ritual, religious meaning, ancestral connection, and moral reciprocity with nature."
+    },
+    {
+      "id": "A5",
+      "label": "Social Reproduction and Collective Participation",
+      "codes": [
+        "O20",
+        "O21",
+        "O22",
+        "O23",
+        "O24"
+      ],
+      "description": "Sasi transmits responsibility and knowledge across generations while enabling women's leadership, social redistribution, and collective action."
+    },
+    {
+      "id": "A6",
+      "label": "Livelihood and Economic Functions",
+      "codes": [
+        "O25",
+        "O26"
+      ],
+      "description": "Sasi is linked to harvest value, resource-based income, commodity quality, and, in one case, tourism-related benefits."
+    },
+    {
+      "id": "A7",
+      "label": "Institutional Adaptation and Cultural Revitalization",
+      "codes": [
+        "O27",
+        "O28",
+        "O29",
+        "O30"
+      ],
+      "description": "Sasi interacts with government, conservation organizations, and contemporary environmental management while also being revitalized in response to cultural change."
+    }
+  ],
+  "open_codes": [
+    {
+      "id": "O01",
+      "label": "Resource extraction prohibition",
+      "meaning_id": "Larangan mengambil sumber daya selama Sasi",
+      "axial": "A1",
+      "videos": [
+        "V1",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "V8",
+        "V10"
+      ]
+    },
+    {
+      "id": "O02",
+      "label": "Temporal closure",
+      "meaning_id": "Pembatasan berlaku untuk jangka waktu tertentu",
+      "axial": "A1",
+      "videos": [
+        "V1",
+        "V4",
+        "V6",
+        "V7",
+        "V8",
+        "V9",
+        "V10"
+      ]
+    },
+    {
+      "id": "O03",
+      "label": "Spatial zoning",
+      "meaning_id": "Wilayah tertentu ditetapkan sebagai area Sasi",
+      "axial": "A1",
+      "videos": [
+        "V1",
+        "V3",
+        "V4",
+        "V5"
+      ]
+    },
+    {
+      "id": "O04",
+      "label": "Boundary marking",
+      "meaning_id": "Tanda fisik menandai area larangan",
+      "axial": "A1",
+      "videos": [
+        "V1",
+        "V3",
+        "V4",
+        "V5"
+      ]
+    },
+    {
+      "id": "O05",
+      "label": "Ritualized reopening",
+      "meaning_id": "Akses dibuka kembali melalui proses tertentu",
+      "axial": "A1",
+      "videos": [
+        "V1",
+        "V4",
+        "V7",
+        "V9",
+        "V10"
+      ]
+    },
+    {
+      "id": "O06",
+      "label": "Selective harvest rules",
+      "meaning_id": "Panen tetap diatur setelah Sasi dibuka",
+      "axial": "A1",
+      "videos": [
+        "V4"
+      ]
+    },
+    {
+      "id": "O07",
+      "label": "Harvest-method restriction",
+      "meaning_id": "Alat atau metode pemanfaatan sumber daya dibatasi",
+      "axial": "A1",
+      "videos": [
+        "V5"
+      ]
+    },
+    {
+      "id": "O08",
+      "label": "Ecosystem recovery",
+      "meaning_id": "Penutupan memberi kesempatan ekosistem pulih",
+      "axial": "A2",
+      "videos": [
+        "V1",
+        "V3"
+      ]
+    },
+    {
+      "id": "O09",
+      "label": "Biodiversity/resource protection",
+      "meaning_id": "Perlindungan biota, hutan, laut, atau sumber daya",
+      "axial": "A2",
+      "videos": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V6",
+        "V8"
+      ]
+    },
+    {
+      "id": "O10",
+      "label": "Resource quality and abundance",
+      "meaning_id": "Sasi berkaitan dengan mutu atau kelimpahan hasil",
+      "axial": "A2",
+      "videos": [
+        "V7",
+        "V8",
+        "V10"
+      ]
+    },
+    {
+      "id": "O11",
+      "label": "Customary authority",
+      "meaning_id": "Aturan memperoleh otoritas dari adat atau tetua",
+      "axial": "A3",
+      "videos": [
+        "V1",
+        "V3",
+        "V6",
+        "V8",
+        "V10",
+        "V11"
+      ]
+    },
+    {
+      "id": "O12",
+      "label": "Customary institutional oversight",
+      "meaning_id": "Lembaga adat mengawasi pelaksanaan Sasi",
+      "axial": "A3",
+      "videos": [
+        "V3",
+        "V11"
+      ]
+    },
+    {
+      "id": "O13",
+      "label": "Monetary sanction",
+      "meaning_id": "Pelanggaran dikenai denda",
+      "axial": "A3",
+      "videos": [
+        "V3",
+        "V7"
+      ]
+    },
+    {
+      "id": "O14",
+      "label": "Physical/supernatural sanction",
+      "meaning_id": "Pelanggaran dikaitkan dengan hukuman fisik atau supranatural",
+      "axial": "A3",
+      "videos": [
+        "V3",
+        "V4",
+        "V10"
+      ]
+    },
+    {
+      "id": "O15",
+      "label": "Community self-enforcement",
+      "meaning_id": "Norma dipertahankan melalui pengawasan sosial",
+      "axial": "A3",
+      "videos": [
+        "V3"
+      ]
+    },
+    {
+      "id": "O16",
+      "label": "Mourning-linked restriction",
+      "meaning_id": "Penutupan sumber daya terkait kematian atau berkabung",
+      "axial": "A4",
+      "videos": [
+        "V1"
+      ]
+    },
+    {
+      "id": "O17",
+      "label": "Religious legitimation",
+      "meaning_id": "Tuhan, gereja, doa, dan keyakinan memberi legitimasi",
+      "axial": "A4",
+      "videos": [
+        "V2",
+        "V4",
+        "V6",
+        "V8",
+        "V9",
+        "V10"
+      ]
+    },
+    {
+      "id": "O18",
+      "label": "Ancestral connection",
+      "meaning_id": "Sasi menghubungkan praktik sekarang dengan leluhur",
+      "axial": "A4",
+      "videos": [
+        "V1",
+        "V6",
+        "V9",
+        "V10",
+        "V11"
+      ]
+    },
+    {
+      "id": "O19",
+      "label": "Reciprocity with nature",
+      "meaning_id": "Hubungan dengan alam dimaknai sebagai penghormatan atau timbal balik",
+      "axial": "A4",
+      "videos": [
+        "V6",
+        "V8"
+      ]
+    },
+    {
+      "id": "O20",
+      "label": "Intergenerational responsibility",
+      "meaning_id": "Sasi diarahkan pada keberlanjutan generasi berikutnya",
+      "axial": "A5",
+      "videos": [
+        "V2",
+        "V3",
+        "V6"
+      ]
+    },
+    {
+      "id": "O21",
+      "label": "Women's leadership",
+      "meaning_id": "Perempuan menjadi pelaku atau pengelola Sasi",
+      "axial": "A5",
+      "videos": [
+        "V2",
+        "V4"
+      ]
+    },
+    {
+      "id": "O22",
+      "label": "Knowledge and skill transfer",
+      "meaning_id": "Praktik Sasi menjadi ruang transfer pengetahuan dan keterampilan",
+      "axial": "A5",
+      "videos": [
+        "V2"
+      ]
+    },
+    {
+      "id": "O23",
+      "label": "Social redistribution",
+      "meaning_id": "Hasil Sasi digunakan untuk kepentingan sosial",
+      "axial": "A5",
+      "videos": [
+        "V2"
+      ]
+    },
+    {
+      "id": "O24",
+      "label": "Collective community action",
+      "meaning_id": "Pelaksanaan melibatkan kerja bersama antarkomunitas atau aktor lokal",
+      "axial": "A5",
+      "videos": [
+        "V5",
+        "V7"
+      ]
+    },
+    {
+      "id": "O25",
+      "label": "Economic return",
+      "meaning_id": "Pembukaan Sasi menghasilkan nilai ekonomi",
+      "axial": "A6",
+      "videos": [
+        "V5",
+        "V7",
+        "V10",
+        "V11"
+      ]
+    },
+    {
+      "id": "O26",
+      "label": "Tourism co-benefit",
+      "meaning_id": "Pemulihan sumber daya berkaitan dengan pengembangan wisata",
+      "axial": "A6",
+      "videos": [
+        "V3"
+      ]
+    },
+    {
+      "id": "O27",
+      "label": "Multi-actor collaboration",
+      "meaning_id": "Adat berinteraksi dengan pemerintah, NGO, atau konservasi formal",
+      "axial": "A7",
+      "videos": [
+        "V1",
+        "V2",
+        "V4",
+        "V5",
+        "V10"
+      ]
+    },
+    {
+      "id": "O28",
+      "label": "Cultural revitalization",
+      "meaning_id": "Praktik lama dihidupkan atau diaktifkan kembali",
+      "axial": "A7",
+      "videos": [
+        "V1",
+        "V4",
+        "V9",
+        "V10"
+      ]
+    },
+    {
+      "id": "O29",
+      "label": "Tradition loss/change",
+      "meaning_id": "Modernisasi dikaitkan dengan melemahnya praktik lama",
+      "axial": "A7",
+      "videos": [
+        "V1",
+        "V11"
+      ]
+    },
+    {
+      "id": "O30",
+      "label": "Integration with modern conservation",
+      "meaning_id": "Sasi disejajarkan atau dihubungkan dengan konservasi kontemporer",
+      "axial": "A7",
+      "videos": [
+        "V1",
+        "V2",
+        "V4",
+        "V5"
+      ]
+    }
+  ],
+  "matrix": [
+    {
+      "video": "V1",
+      "A1": 1,
+      "A2": 1,
+      "A3": 1,
+      "A4": 1,
+      "A5": 1,
+      "A6": 0,
+      "A7": 1
+    },
+    {
+      "video": "V2",
+      "A1": 1,
+      "A2": 1,
+      "A3": 1,
+      "A4": 1,
+      "A5": 1,
+      "A6": 0,
+      "A7": 1
+    },
+    {
+      "video": "V3",
+      "A1": 1,
+      "A2": 1,
+      "A3": 1,
+      "A4": 0,
+      "A5": 1,
+      "A6": 1,
+      "A7": 0
+    },
+    {
+      "video": "V4",
+      "A1": 1,
+      "A2": 1,
+      "A3": 1,
+      "A4": 1,
+      "A5": 1,
+      "A6": 0,
+      "A7": 1
+    },
+    {
+      "video": "V5",
+      "A1": 1,
+      "A2": 1,
+      "A3": 1,
+      "A4": 0,
+      "A5": 1,
+      "A6": 1,
+      "A7": 1
+    },
+    {
+      "video": "V6",
+      "A1": 1,
+      "A2": 1,
+      "A3": 1,
+      "A4": 1,
+      "A5": 1,
+      "A6": 0,
+      "A7": 0
+    },
+    {
+      "video": "V7",
+      "A1": 1,
+      "A2": 1,
+      "A3": 1,
+      "A4": 1,
+      "A5": 1,
+      "A6": 1,
+      "A7": 0
+    },
+    {
+      "video": "V8",
+      "A1": 1,
+      "A2": 1,
+      "A3": 1,
+      "A4": 1,
+      "A5": 0,
+      "A6": 0,
+      "A7": 0
+    },
+    {
+      "video": "V9",
+      "A1": 1,
+      "A2": 0,
+      "A3": 1,
+      "A4": 1,
+      "A5": 1,
+      "A6": 0,
+      "A7": 1
+    },
+    {
+      "video": "V10",
+      "A1": 1,
+      "A2": 1,
+      "A3": 1,
+      "A4": 1,
+      "A5": 1,
+      "A6": 1,
+      "A7": 1
+    },
+    {
+      "video": "V11",
+      "A1": 1,
+      "A2": 0,
+      "A3": 1,
+      "A4": 1,
+      "A5": 1,
+      "A6": 1,
+      "A7": 1
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension": "Legitimacy and authority",
+      "evidence": "V1, 00:02:24–00:04:50: restrictions concern places associated with deceased relatives and marked sago groves. Codes O16/O18 and O04/O11 connect mourning and inherited authority with visible prohibition; ritual meaning does not verify ecological effects."
+    },
+    {
+      "dimension": "Closure and reopening",
+      "evidence": "V4, 00:01:03–00:03:01: church service and marker removal precede renewed harvesting, with narrated minimum sizes of 15 cm for sea cucumbers and 6 to 7 cm for lobsters. Codes O05/O06/O17 indicate conditional reopening, not unrestricted extraction."
+    },
+    {
+      "dimension": "Resource renewal",
+      "evidence": "V7, 00:00:05–00:01:26: a speaker associates a three-month closure with abundant marine yields. Codes O02/O10 connect restraint with reported abundance; no biophysical measurement is supplied."
+    },
+    {
+      "dimension": "Social and livelihood benefits",
+      "evidence": "V2, 00:01:07–00:01:29: a three-day harvest is intended to assist a family needing medical referral (O23). V5, 00:02:58–00:03:52: the 2019 opening reportedly generated IDR 21 million (O25). Neither statement establishes net household income or equitable distribution."
+    },
+    {
+      "dimension": "Continuity across generations",
+      "evidence": "V2, 00:02:11–00:03:45: future-oriented responsibility, a younger participant’s learning, and practical training appear in the Waifuna account. Codes O20/O21/O22 connect continuity with participation; long-term learning outcomes are not measured."
+    },
+    {
+      "dimension": "Institutional adaptation",
+      "evidence": "V1, 00:06:05–00:06:34: a Marori speaker requests national park support to reactivate Sasi. Codes O27/O28 identify a desired collaboration and revival, not a completed intervention or verified transfer of decision rights."
+    }
+  ],
+  "timing": [
+    {
+      "source": "V1 Wasur mourning",
+      "timing": "At least 1,000 days",
+      "passage": "00:02:24–00:03:40"
+    },
+    {
+      "source": "V4 Adui marine Sasi",
+      "timing": "September 2022 to 19 October 2023",
+      "passage": "00:01:03–00:01:52"
+    },
+    {
+      "source": "V7 Mandoni marine Sasi",
+      "timing": "3 months",
+      "passage": "00:00:05–00:01:26"
+    },
+    {
+      "source": "V10 Kaimana nutmeg",
+      "timing": "Up to 6 months",
+      "passage": "00:01:56–00:02:25"
+    }
+  ],
+  "figures": [
+    {
+      "id": 1,
+      "title": "Interpretive Pathway of Spiritual-Cultural Legitimacy and Customary Authority",
+      "src": "figure-1.png",
+      "editable": "figure-1.drawio"
+    },
+    {
+      "id": 2,
+      "title": "Interpretive Pathway of Regulated Closure and Reopening of Resource Access",
+      "src": "figure-2.png",
+      "editable": "figure-2.drawio"
+    },
+    {
+      "id": 3,
+      "title": "Interpretive Pathway of Ecological and Resource Regeneration in the Sasi Narratives",
+      "src": "figure-3.png",
+      "editable": "figure-3.drawio"
+    },
+    {
+      "id": 4,
+      "title": "Interpretive Pathway of Social and Livelihood Benefits",
+      "src": "figure-4.png",
+      "editable": "figure-4.drawio"
+    },
+    {
+      "id": 5,
+      "title": "Interpretive Pathway of Intergenerational Continuity",
+      "src": "figure-5.png",
+      "editable": "figure-5.drawio"
+    },
+    {
+      "id": 6,
+      "title": "Interpretive Pathway of Institutional Adaptation and Cultural Revitalization",
+      "src": "figure-6.png",
+      "editable": "figure-6.drawio"
+    },
+    {
+      "id": 7,
+      "title": "Conceptual Model of Sasi as Customary Socio-Ecological Governance",
+      "src": "figure-7.png",
+      "editable": "figure-7.drawio"
+    }
+  ]
+}
